@@ -1,13 +1,18 @@
-import { useState } from 'react'
 import Login from './pages/Login'
+import Ragister from './pages/Register'
 import './App.css'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 
 function App() {
-
   return (
-  <div className='bg-gray-200 h-screen w-screen flex justify-center items-center'>
-    <Login/>
-  </div>    
+    <Router>
+      <div className="App">
+        <Routes>
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Ragister />} />
+        </Routes>
+      </div>
+    </Router>
   )
 }
 
